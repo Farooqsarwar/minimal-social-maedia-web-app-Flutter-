@@ -1,0 +1,8 @@
+# Ignore system files
+.Bin/
+*.sys
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
